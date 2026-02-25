@@ -1,0 +1,8 @@
+# 忽略原始数据目录
+data/
+# 忽略可视化图片目录
+result_images/
+# 忽略所有 CSV 文件（可选，防止其他数据文件被跟踪）
+*.csv
+# 忽略 Jupyter Notebook 检查点
+.ipynb_checkpoints/
